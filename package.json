@@ -1,0 +1,24 @@
+{
+  "name": "prompt-to-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Describe a dashboard in plain words, get a live interactive dashboard rendered with OpenUI.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@openuidev/react-lang": "^1.3.0",
+    "@openuidev/react-ui": "^0.20.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
+}
